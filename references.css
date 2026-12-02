@@ -1,0 +1,61 @@
+.references-section {
+  padding: clamp(42px, 6vw, 82px) 5%;
+  background: #e9e5d5;
+  color: #263d2c;
+}
+
+.references-content {
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+.references-content > .eyebrow {
+  color: #526942;
+}
+
+.references-content h1 {
+  margin: 12px 0 18px;
+  font: clamp(44px, 6vw, 72px)/1.08 'Libre Caslon Display', Georgia, serif;
+}
+
+.references-content h1 span {
+  display: inline-block;
+  margin-inline-start: .4em;
+  color: #526942;
+  font-size: .38em;
+  letter-spacing: .1em;
+}
+
+.references-intro {
+  max-width: 65ch;
+  margin: 0 0 34px;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.reference-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid #aebd9d;
+}
+
+.reference-list li {
+  padding: 20px 0;
+  border-top: 1px solid #aebd9d;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.reference-list a {
+  display: block;
+  width: fit-content;
+  margin-top: 6px;
+  color: #3e5b35;
+  text-decoration: underline;
+  text-underline-offset: .24em;
+}
+
+.reference-list a:hover {
+  color: #1b3523;
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Neo4j model · Hong Kong Shophouse Archive</title><meta name="description" content="Explore Hong Kong’s shophouse heritage through photographs, time, and connected histories. Browse the Hong Kong Tong Lau Tropy photo collection."><link rel="icon" type="image/svg+xml" href="assets/shophouse-mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="pages.css?v=places-names-20261104"><link rel="stylesheet" href="evidence-graph.css?v=interactive-graph"><link rel="stylesheet" href="site-unified.css?v=select-width-20261130"></head>
+<body data-page="neo4j"><header class="archive-header"><a class="brand" href="index.html"><span class="brand-icon"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 22L40 7L70 22M14 21V72H66V21M8 73H72M14 26H66M10 49H70M10 55H70M19 49V55M28 49V55M39 49V55M50 49V55M61 49V55M16 55V72M40 55V72M64 55V72M16 66Q28 49 40 66M40 66Q52 49 64 66"/><path d="M22 32H32V43H22ZM48 32H58V43H48Z"/></svg></span><span class="brand-wordmark"><small>HONG KONG · 香港</small><b>Shophouse Archive</b><span>唐樓影像檔案</span></span></a><button id="menu-toggle" class="menu-toggle" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span></button><nav id="site-navigation" aria-label="Main navigation"><a href="index.html" data-page="home">Home</a><a href="history-timeline.html" data-page="history-timeline">Timeline & history</a><a href="analysis.html" data-page="analysis">Data analysis</a><a href="archive.html" data-page="archive">Photo archive</a><a href="references.html" data-page="references">References</a></nav><button class="header-about" id="about">About</button></header><main><section class="connection-section neo4j-page"><div id="relationships" class="neo4j-section">
+  <div class="neo4j-heading">
+    <div>
+      <div class="eyebrow">NEO4J EVIDENCE GRAPH · 唐樓證據圖譜</div>
+      <h1 class="page-title">Shophouses and the laws around them.</h1>
+    </div>
+    <p>Explore the links between Hong Kong’s building laws and the features recorded in 19 shophouse cases.</p>
+  </div>
+  <section class="evidence-panel law-network" aria-labelledby="law-network-title">
+    <div class="evidence-head">
+      <div>
+        <div class="eyebrow">BOOK CASE STUDY · 法規與唐樓</div>
+        <h2 id="law-network-title">How laws and buildings connect</h2>
+      </div>
+      <p>26 laws · 19 case records · 17 topics</p>
+    </div>
+    <div class="law-network-controls">
+      <label for="law-network-mode">View</label>
+      <select id="law-network-mode" disabled><option value="topics">Explore topics</option><option value="comparisons">Compare before and after</option></select>
+      <label for="law-network-topic" id="law-network-picker-label">Explore a topic</label>
+      <select id="law-network-topic" disabled></select>
+      <button type="button" id="law-network-reset" disabled>Reset layout</button>
+      <span id="law-network-count" aria-live="polite"></span>
+    </div>
+    <p class="law-network-guide">Click a node to open its evidence. Drag to move it, or focus it and use the arrow keys.</p>
+    <div class="evidence-scroll law-network-scroll" role="region" aria-label="Law and building network" tabindex="0" hidden>
+      <div class="evidence-diagram">
+        <div class="evidence-columns"></div>
+        <svg aria-hidden="true"></svg>
+      </div>
+    </div>
+    <section class="evidence-detail law-network-detail" aria-label="Selected graph evidence" aria-live="polite">
+      <p>Loading the case-study graph…</p>
+      <noscript><p>Enable JavaScript to explore the graph.</p></noscript>
+    </section>
+    <p class="evidence-method">The graph links laws and book records through shared topics. A link identifies evidence to compare or investigate. Establishing whether a law applied to a specific building or alteration requires dated records and the relevant approval or licensing evidence.</p>
+    <div class="law-network-findings">
+      <article><h3>Different balconies, same structure</h3><p>113 Bonham Strand and Lui Seng Chun both used reinforced concrete around 1931. One has a cantilevered balcony, the other a column-supported verandah. Both designs predate the 1935 ordinance.</p></article>
+      <article><h3>One building, different dates</h3><p>113 Bonham Strand and 為群公寓 both had open balconies that were later altered. The book records the changes but gives no alteration year, so the construction year cannot date the work.</p></article>
+      <article><h3>Where the evidence is strongest</h3><p>Six laws connect to height and bulk, with storey records for all 19 cases. Six also connect to light and ventilation, where the book provides only one case with a recorded courtyard.</p></article>
+    </div>
+    <p class="evidence-method">Building evidence comes from the revised case notes for 《尋蹤覓蹟：香港唐樓故事》. The case count includes both individual buildings and building groups. Read the <a href="history-timeline.html#history">archive’s law summaries</a>.</p>
+  </section>
+  <details class="evidence-schema" id="graph-method">
+    <summary>How the Neo4j visualization was made</summary>
+    <div class="law-network-method">
+      <p><strong>Model the evidence.</strong> Neo4j stores laws, topics, recorded features and building cases as nodes. A law connects to the topics it addresses. A building connects to its recorded features, with the source wording and book page on that connection. Construction and rebuilding dates are stored separately from later alterations.</p>
+      <p><strong>Query the relationships.</strong> In topic view, Cypher follows law → topic ← feature ← building. The before-and-after view uses selected query results for 1903, 1935 and 1956. It groups the displayed cases by recorded construction or rebuilding date. If a date is too broad or uncertain to place, the case stays in the unclear group.</p>
+      <p><strong>Draw the graph in the browser.</strong> The archive uses a published snapshot of the Neo4j data. Each row becomes a clickable node or a connecting line. Dragging changes a node’s position and redraws its lines. Selecting a node highlights its immediate connections and opens the supporting evidence.</p>
+      <p><strong>Read the result.</strong> Dates show whether a recorded design predates or follows a regulation. Establishing that a rule applied to a specific property or caused an alteration requires project-level records, such as dated drawings, approvals or inspection files.</p>
+    </div>
+  </details>
+</div></section></main><footer><a class="brand" href="index.html"><span class="brand-icon"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 22L40 7L70 22M14 21V72H66V21M8 73H72M14 26H66M10 49H70M10 55H70M19 49V55M28 49V55M39 49V55M50 49V55M61 49V55M16 55V72M40 55V72M64 55V72M16 66Q28 49 40 66M40 66Q52 49 64 66"/><path d="M22 32H32V43H22ZM48 32H58V43H48Z"/></svg></span><span>HONG KONG<br><b>SHOPHOUSE ARCHIVE</b></span></a><p>Hong Kong Tong Lau · Tropy collection<br>Source credits are available in each photograph record.</p><span>香港唐樓影像檔案</span></footer><dialog id="modal"><button class="close" aria-label="Close dialog">×</button><div id="modal-body"></div></dialog><script src="tropy-data.js?v=places-names-20261104"></script><script src="history-data.js?v=places-names-20261104"></script><script src="app.js?v=places-names-20261104"></script><script src="navigation.js?v=places-names-20261104"></script><script src="law-network.js?v=interactive-graph" defer></script><script src="zh-content.js?v=complete-20261130"></script><script src="en-content.js?v=20261201"></script><script src="language.js?v=contact-20261202"></script></body></html>

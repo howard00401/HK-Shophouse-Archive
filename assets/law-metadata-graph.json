@@ -1,0 +1,1336 @@
+{
+  "nodes": [
+    {
+      "id": "law-01",
+      "name": "Closed Houses and Insanitary Dwellings Ordinance (No. 15 of 1894)",
+      "date": "1894",
+      "text": "Required at least one external-air window in every habitable room, with clear window area of at least one-tenth of floor area. Defined overcrowding by reference to 30 sq ft of habitable floor area and 400 cu ft of clear internal air space per adult. Limited building height according to street width, generally requiring Sanitary Board permission above 76 ft, and strengthened powers against dwellings closed as insanitary but still occupied.",
+      "kind": "law"
+    },
+    {
+      "id": "law-02",
+      "name": "Taipingshan Resumption Ordinance (No. 8 of 1894)",
+      "date": "1894",
+      "text": "Enabled compulsory resumption and clearance of private property in the plague-hit Tai Ping Shan district for sanitary reconstruction. It was district-specific rather than a general design code, but directly caused demolition and displacement in a dense tong lau neighbourhood.",
+      "kind": "law"
+    },
+    {
+      "id": "law-03",
+      "name": "Insanitary Properties Ordinance",
+      "date": "1899",
+      "text": "Required new domestic buildings to provide rear lanes or yards, reported as varying from approximately 6 to 14 ft according to building depth, and extended official action against insanitary property.",
+      "kind": "law"
+    },
+    {
+      "id": "law-04",
+      "name": "Public Health and Buildings Ordinance (No. 1 of 1903)",
+      "date": "1903",
+      "text": "The first comprehensive post-plague code for tong lau. Key provisions included rear open space and a scavenging lane of at least 6 ft; new domestic buildings normally limited to four storeys including the ground storey and 76 ft; height tied to street width; building depth normally limited to 40 ft; external-air windows; party-wall, drainage and latrine standards; overcrowding controls; and restrictions on verandahs, balconies and other projections over Crown land.",
+      "kind": "law"
+    },
+    {
+      "id": "law-05",
+      "name": "Rents Ordinance",
+      "date": "1921",
+      "text": "Froze residential tenement rents at their 31 December 1920 level and generally prevented eviction while tenants complied with their tenancy terms. New buildings were treated differently to encourage supply. It did not regulate architectural form.",
+      "kind": "law"
+    },
+    {
+      "id": "law-06",
+      "name": "Buildings Ordinance (No. 18 of 1935)",
+      "date": "1935",
+      "text": "Normally limited buildings to three storeys unless constructed of fire-resistant materials; domestic buildings normally could not exceed five storeys without special permission. Reduced normal building depth from 40 to 35 ft, required light and ventilation at every staircase storey, tightened latrine and construction standards, and retained street-width/height and setback controls.",
+      "kind": "law"
+    },
+    {
+      "id": "law-07",
+      "name": "Public Health (Sanitation) Ordinance (No. 15 of 1935)",
+      "date": "1935",
+      "text": "Continued the sanitary side of the former 1903 regime, including powers concerning overcrowding, latrines, cleansing, nuisances, light and ventilation, while the Buildings Ordinance separately regulated construction.",
+      "kind": "law"
+    },
+    {
+      "id": "law-08",
+      "name": "Prevention of Eviction Ordinance",
+      "date": "1938",
+      "text": "Restricted landlords’ ability to recover possession from tenants; it was a tenancy-protection measure rather than a building-design code.",
+      "kind": "law"
+    },
+    {
+      "id": "law-09",
+      "name": "Town Planning Ordinance",
+      "date": "1939",
+      "text": "Established the Town Planning Board and statutory layout planning, enabling control over area layout and suitable building types. Later Outline Zoning Plans could restrict land use, redevelopment, building height and plot ratio, and could require planning permission for particular changes.",
+      "kind": "law"
+    },
+    {
+      "id": "law-10",
+      "name": "Landlord and Tenant Ordinance",
+      "date": "1947",
+      "text": "Consolidated wartime and post-war controls over “standard rent” for pre-war premises and provided sitting tenants with security of tenure, subject to exceptions including redevelopment, arrears, breach and owner occupation. Amendments in the 1950s addressed refurbishment increases and compensation for redevelopment displacement.",
+      "kind": "law"
+    },
+    {
+      "id": "law-11",
+      "name": "Buildings Ordinance (No. 68 of 1955; the foundation of present Cap. 123)",
+      "date": "1955",
+      "text": "Required building-plan approval and consent for works; regulated occupation and material changes of use; allowed stop-work, demolition or alteration orders; and empowered closure, repair or demolition of buildings made dangerous by fire, weather, dilapidation, use or lack of fire escapes. Together with subsidiary regulations, it replaced the pre-war framework and permitted greater high-rise intensity.",
+      "kind": "law"
+    },
+    {
+      "id": "law-12",
+      "name": "Building (Planning), Building (Construction) and related regulations",
+      "date": "1956",
+      "text": "Operationalised the 1955 ordinance with detailed planning and construction requirements. The planning system controlled building bulk through street width, site and volume rules and allowed much taller, denser composite tenements than the pre-war five-storey norm.",
+      "kind": "law"
+    },
+    {
+      "id": "law-13",
+      "name": "Public Health and Municipal Services Ordinance (No. 30 of 1960; later Cap. 132)",
+      "date": "1960",
+      "text": "Treated overcrowding dangerous or injurious to health as a nuisance. Enabled controls over occupant numbers, access to light and ventilation, verandahs, balconies, cocklofts, cubicles, partitions, bunks and beds, and allowed notices requiring sufficient effective latrine accommodation.",
+      "kind": "law"
+    },
+    {
+      "id": "law-14",
+      "name": "Buildings Ordinance (Application to the New Territories) Ordinance and replacement Cap. 121",
+      "date": "1961 and 1987",
+      "text": "Extended building control to the New Territories from 1 January 1961, but exempted qualifying small buildings from normal plan-approval, consent and occupation-permit procedures. Exemption depended on dimensional and other criteria; later rules generally limited New Territories exempted houses to three storeys, 27 ft (8.23 m) and 700 sq ft (65.03 sq m) roofed-over area. Exceeding the criteria invalidated the exemption.",
+      "kind": "law"
+    },
+    {
+      "id": "law-15",
+      "name": "Building (Planning) Regulations (main implementation from 1966)",
+      "date": "1962",
+      "text": "Replaced the 1956 volume-based approach with plot-ratio and site-coverage control, linked to site class, use and height. Concessions for verandah/balcony projections over public streets were withdrawn, affecting the form of new shophouse redevelopment. The regime encouraged taller buildings with reduced upper coverage rather than very bulky blocks.",
+      "kind": "law"
+    },
+    {
+      "id": "law-16",
+      "name": "Rent Increases (Domestic Premises) Ordinance and Landlord and Tenant (Consolidation) Ordinance",
+      "date": "1970 and 1973",
+      "text": "The 1970 measure followed a temporary rent freeze and capped increases for covered domestic tenancies at 15% every two years. The 1973 consolidation retained pre-war controls and added a post-war domestic tenancy regime. Rent control for pre-war and post-war domestic lettings ultimately expired after 31 December 1998.",
+      "kind": "law"
+    },
+    {
+      "id": "law-17",
+      "name": "Antiquities and Monuments Ordinance (Cap. 53)",
+      "date": "1976",
+      "text": "Declared monuments—and, after the 1982 amendment, proposed monuments—cannot be excavated, demolished, altered or subjected to specified works without an Antiquities Authority permit. Grade I, II or III status alone does not provide statutory protection against demolition.",
+      "kind": "law"
+    },
+    {
+      "id": "law-18",
+      "name": "Land Development Corporation Ordinance",
+      "date": "1987 (operating from 1988)",
+      "text": "Established a statutory corporation to acquire property, prepare development schemes and undertake or facilitate urban renewal, generally on “prudent commercial principles.” It did not impose a tong lau design code, but enabled assembly and redevelopment of old urban sites.",
+      "kind": "law"
+    },
+    {
+      "id": "law-19",
+      "name": "Hotel and Guesthouse Accommodation Ordinance (Cap. 349)",
+      "date": "1991",
+      "text": "Hotels and guesthouses within its scope require licences and must comply with requirements concerning design, structure, fire precautions, health, sanitation and safety. It applies to a tong lau only when used for covered accommodation, not merely because it is an old tenement.",
+      "kind": "law"
+    },
+    {
+      "id": "law-20",
+      "name": "Bedspace Apartments Ordinance (Cap. 447)",
+      "date": "1994",
+      "text": "A flat containing 12 or more bedspaces used as rented sleeping accommodation requires a licence. Standards cover structure, fire safety, means of escape, sanitary and plumbing facilities, maintenance, fire-service installations and electrical work.",
+      "kind": "law"
+    },
+    {
+      "id": "law-21",
+      "name": "Fire Safety (Commercial Premises) Ordinance (Cap. 502) and extension to specified commercial buildings",
+      "date": "1997 and 1998",
+      "text": "Enabled directions requiring older covered commercial premises and buildings to upgrade fire-service installations, escape arrangements, fire-resisting construction and firefighting access. It may apply to commercial parts or conversions of tong lau, depending on the statutory building/premises category.",
+      "kind": "law"
+    },
+    {
+      "id": "law-22",
+      "name": "Land (Compulsory Sale for Redevelopment) Ordinance (Cap. 545)",
+      "date": "1998 (effective 1999)",
+      "text": "Allowed a person or group owning at least 90% of the undivided shares to apply to the Lands Tribunal for sale of the whole lot for redevelopment. The tribunal had to be satisfied that redevelopment was justified by age or state of repair and that reasonable acquisition steps had been taken.",
+      "kind": "law"
+    },
+    {
+      "id": "law-23",
+      "name": "Urban Renewal Authority Ordinance (No. 63 of 2000; Cap. 563)",
+      "date": "2000",
+      "text": "Replaced the LDC with the Urban Renewal Authority and provided procedures for development projects, development schemes and associated land resumption. Statutory purposes include replacing dilapidated areas, improving structural stability and fire safety, promoting rehabilitation, and preserving buildings of historical, cultural or architectural interest.",
+      "kind": "law"
+    },
+    {
+      "id": "law-24",
+      "name": "Fire Safety (Buildings) Ordinance (Cap. 572)",
+      "date": "2002 (operating from 2007)",
+      "text": "Directly relevant to surviving old composite and domestic tong lau. Covered buildings generally include composite buildings and domestic buildings over three storeys constructed, or with plans first submitted, on or before 1 March 1987. Directions may require improved means of escape, fire-resisting construction, firefighting access, sprinklers, hydrant/hose-reel systems, manual alarms, emergency lighting and ventilation cut-off devices.",
+      "kind": "law"
+    },
+    {
+      "id": "law-25",
+      "name": "Buildings Ordinance enforcement amendments and Building (Minor Works) Regulation (Cap. 123N)",
+      "date": "2004 and 2008",
+      "text": "The 2004 amendment increased penalties for knowingly carrying out unauthorised building works and for failing to comply with removal/reinstatement orders. The 2008 Minor Works Regulation introduced simplified procedures for specified lower-risk works rather than requiring the full prior-approval process. Major structural alterations, unsafe subdivision works, blocked escapes, unauthorised rooftops and noncompliant drainage remained enforceable under the Buildings Ordinance.",
+      "kind": "law"
+    },
+    {
+      "id": "law-26",
+      "name": "Landlord and Tenant (Consolidation) (Amendment) Ordinance 2004",
+      "date": "2004",
+      "text": "Ended the general Part IV security-of-tenure regime after 8 July 2004, following the earlier expiry of domestic rent control in 1998. It did not remove building-safety law or protections arising from individual tenancy contracts.",
+      "kind": "law"
+    },
+    {
+      "id": "topic:light",
+      "name": "Light and ventilation",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:bulk",
+      "name": "Height and building bulk",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:rear",
+      "name": "Rear lanes and open space",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:clearance",
+      "name": "Resumption and clearance",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:tenure",
+      "name": "Rent and tenure",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:construction",
+      "name": "Structure and fire resistance",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:sanitation",
+      "name": "Sanitation and occupancy density",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:projection",
+      "name": "Street-facing projections",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:landUse",
+      "name": "Land and building use",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:works",
+      "name": "Works and approvals",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:nt",
+      "name": "New Territories applicability",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:conservation",
+      "name": "Conservation and revitalisation",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:renewal",
+      "name": "Acquisition and redevelopment",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:guesthouse",
+      "name": "Guesthouse licensing",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:bedspace",
+      "name": "Bedspace apartment licensing",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:commercialFire",
+      "name": "Commercial fire safety",
+      "kind": "topic"
+    },
+    {
+      "id": "topic:buildingFire",
+      "name": "Fire safety in existing buildings",
+      "kind": "topic"
+    },
+    {
+      "id": "feature:storeys",
+      "name": "Recorded storeys",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:brick",
+      "name": "Brick walls and timber",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:concrete",
+      "name": "Reinforced concrete structure",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:columns",
+      "name": "Column support",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:cantilever",
+      "name": "Cantilevered balcony",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:courtyard",
+      "name": "Front and rear blocks with courtyard",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:window",
+      "name": "Window enclosure or alteration",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:metal",
+      "name": "Metal balcony enclosure",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:open",
+      "name": "Originally open balcony or verandah",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:commercial",
+      "name": "Recorded commercial use",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:residential",
+      "name": "Recorded residential use",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:guesthouse",
+      "name": "Recorded guesthouse use",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:bedspace",
+      "name": "Bedspace-style housing description",
+      "kind": "feature"
+    },
+    {
+      "id": "feature:reuse",
+      "name": "Conservation or revitalisation record",
+      "kind": "feature"
+    },
+    {
+      "id": "case:01",
+      "name": "威靈頓街120號",
+      "date": "約1878–1880年重建；書中另以1894年照片考證",
+      "place": "中環威靈頓街120號",
+      "scope": "單棟",
+      "kind": "case"
+    },
+    {
+      "id": "case:02",
+      "name": "和昌大押",
+      "date": "約1888年至1900年代初",
+      "place": "灣仔莊士敦道60–66號",
+      "scope": "建築群",
+      "kind": "case"
+    },
+    {
+      "id": "case:03",
+      "name": "源吉林",
+      "date": "1889年",
+      "place": "上環蘇杭街112號",
+      "scope": "單棟",
+      "kind": "case"
+    },
+    {
+      "id": "case:04",
+      "name": "皇后大道中172–176號",
+      "date": "約1900年",
+      "place": "中環皇后大道中172–176號",
+      "scope": "建築群",
+      "kind": "case"
+    },
+    {
+      "id": "case:05",
+      "name": "荷李活道60號",
+      "date": "約1920年代",
+      "place": "上環荷李活道60號",
+      "scope": "單棟",
+      "kind": "case"
+    },
+    {
+      "id": "case:06",
+      "name": "德輔道西207號",
+      "date": "1921年",
+      "place": "西營盤德輔道西207號",
+      "scope": "單棟",
+      "kind": "case"
+    },
+    {
+      "id": "case:07",
+      "name": "醫局街170號",
+      "date": "約1930年代",
+      "place": "深水埗醫局街170號",
+      "scope": "單棟",
+      "kind": "case"
+    },
+    {
+      "id": "case:08",
+      "name": "藍屋建築群",
+      "date": "藍屋1922年；黃屋1920年代；橙屋1950年代",
+      "place": "灣仔石水渠街72–74A號、慶雲街2–8號、景星街8號",
+      "scope": "建築群",
+      "kind": "case"
+    },
+    {
+      "id": "case:09",
+      "name": "南昌街117–125號",
+      "date": "1910年代起陸續興建；119及121號飾面留有「1933」字樣",
+      "place": "深水埗南昌街117–125號",
+      "scope": "建築群",
+      "kind": "case"
+    },
+    {
+      "id": "case:10",
+      "name": "般咸道35號",
+      "date": "戰前；書中推考可能建於1920年代，確切年份未定",
+      "place": "西營盤般咸道35號",
+      "scope": "單棟",
+      "kind": "case"
+    },
+    {
+      "id": "case:11",
+      "name": "彌敦道729號",
+      "date": "1929年",
+      "place": "旺角彌敦道729號",
+      "scope": "單棟",
+      "kind": "case"
+    },
+    {
+      "id": "case:12",
+      "name": "文咸東街113號",
+      "date": "1930–1931年重建",
+      "place": "上環文咸東街113號",
+      "scope": "單棟",
+      "kind": "case"
+    },
+    {
+      "id": "case:13",
+      "name": "雷生春",
+      "date": "1931年",
+      "place": "旺角荔枝角道119號",
+      "scope": "單棟",
+      "kind": "case"
+    },
+    {
+      "id": "case:14",
+      "name": "太子道西200號及毗鄰樓群",
+      "date": "約1930年代起興建",
+      "place": "旺角太子道西190–220號一帶；以200號為中心",
+      "scope": "建築群",
+      "kind": "case"
+    },
+    {
+      "id": "case:15",
+      "name": "彌敦道190號",
+      "date": "1937年",
+      "place": "尖沙咀彌敦道190號，近柯士甸道",
+      "scope": "單棟",
+      "kind": "case"
+    },
+    {
+      "id": "case:16",
+      "name": "十三街唐樓群",
+      "date": "1950年代起",
+      "place": "土瓜灣馬頭角「十三街」一帶",
+      "scope": "建築群",
+      "kind": "case"
+    },
+    {
+      "id": "case:17",
+      "name": "「卅間」唐樓群",
+      "date": "戰後約1950年代重建",
+      "place": "上環華賢坊西、士丹頓街一帶",
+      "scope": "建築群",
+      "kind": "case"
+    },
+    {
+      "id": "case:18",
+      "name": "永利街唐樓群",
+      "date": "1951–1953年",
+      "place": "上環永利街",
+      "scope": "建築群",
+      "kind": "case"
+    },
+    {
+      "id": "case:19",
+      "name": "為群公寓",
+      "date": "1964年",
+      "place": "深水埗南昌街14號",
+      "scope": "單棟",
+      "kind": "case"
+    },
+    {
+      "id": "case:17A",
+      "name": "士丹頓街88–90號",
+      "date": "個別門牌重建年份未明；所屬樓群約1950年代重建",
+      "place": "上環士丹頓街88–90號",
+      "scope": "分棟記錄",
+      "kind": "case"
+    }
+  ],
+  "edges": [
+    {
+      "source": "law-01",
+      "target": "topic:light"
+    },
+    {
+      "source": "law-01",
+      "target": "topic:bulk"
+    },
+    {
+      "source": "law-01",
+      "target": "topic:sanitation"
+    },
+    {
+      "source": "law-02",
+      "target": "topic:clearance"
+    },
+    {
+      "source": "law-03",
+      "target": "topic:rear"
+    },
+    {
+      "source": "law-03",
+      "target": "topic:sanitation"
+    },
+    {
+      "source": "law-04",
+      "target": "topic:rear"
+    },
+    {
+      "source": "law-04",
+      "target": "topic:light"
+    },
+    {
+      "source": "law-04",
+      "target": "topic:bulk"
+    },
+    {
+      "source": "law-04",
+      "target": "topic:projection"
+    },
+    {
+      "source": "law-04",
+      "target": "topic:sanitation"
+    },
+    {
+      "source": "law-04",
+      "target": "topic:construction"
+    },
+    {
+      "source": "law-05",
+      "target": "topic:tenure"
+    },
+    {
+      "source": "law-06",
+      "target": "topic:bulk"
+    },
+    {
+      "source": "law-06",
+      "target": "topic:construction"
+    },
+    {
+      "source": "law-06",
+      "target": "topic:light"
+    },
+    {
+      "source": "law-06",
+      "target": "topic:sanitation"
+    },
+    {
+      "source": "law-07",
+      "target": "topic:sanitation"
+    },
+    {
+      "source": "law-07",
+      "target": "topic:light"
+    },
+    {
+      "source": "law-08",
+      "target": "topic:tenure"
+    },
+    {
+      "source": "law-09",
+      "target": "topic:landUse"
+    },
+    {
+      "source": "law-09",
+      "target": "topic:bulk"
+    },
+    {
+      "source": "law-10",
+      "target": "topic:tenure"
+    },
+    {
+      "source": "law-10",
+      "target": "topic:renewal"
+    },
+    {
+      "source": "law-11",
+      "target": "topic:works"
+    },
+    {
+      "source": "law-11",
+      "target": "topic:landUse"
+    },
+    {
+      "source": "law-11",
+      "target": "topic:construction"
+    },
+    {
+      "source": "law-11",
+      "target": "topic:buildingFire"
+    },
+    {
+      "source": "law-12",
+      "target": "topic:bulk"
+    },
+    {
+      "source": "law-12",
+      "target": "topic:construction"
+    },
+    {
+      "source": "law-12",
+      "target": "topic:light"
+    },
+    {
+      "source": "law-13",
+      "target": "topic:sanitation"
+    },
+    {
+      "source": "law-13",
+      "target": "topic:light"
+    },
+    {
+      "source": "law-14",
+      "target": "topic:nt"
+    },
+    {
+      "source": "law-15",
+      "target": "topic:bulk"
+    },
+    {
+      "source": "law-15",
+      "target": "topic:projection"
+    },
+    {
+      "source": "law-15",
+      "target": "topic:landUse"
+    },
+    {
+      "source": "law-16",
+      "target": "topic:tenure"
+    },
+    {
+      "source": "law-17",
+      "target": "topic:conservation"
+    },
+    {
+      "source": "law-18",
+      "target": "topic:renewal"
+    },
+    {
+      "source": "law-19",
+      "target": "topic:guesthouse"
+    },
+    {
+      "source": "law-20",
+      "target": "topic:bedspace"
+    },
+    {
+      "source": "law-21",
+      "target": "topic:commercialFire"
+    },
+    {
+      "source": "law-22",
+      "target": "topic:renewal"
+    },
+    {
+      "source": "law-23",
+      "target": "topic:renewal"
+    },
+    {
+      "source": "law-23",
+      "target": "topic:conservation"
+    },
+    {
+      "source": "law-24",
+      "target": "topic:buildingFire"
+    },
+    {
+      "source": "law-25",
+      "target": "topic:works"
+    },
+    {
+      "source": "law-26",
+      "target": "topic:tenure"
+    },
+    {
+      "source": "topic:bulk",
+      "target": "feature:storeys"
+    },
+    {
+      "source": "topic:construction",
+      "target": "feature:brick"
+    },
+    {
+      "source": "topic:construction",
+      "target": "feature:concrete"
+    },
+    {
+      "source": "topic:projection",
+      "target": "feature:columns"
+    },
+    {
+      "source": "topic:projection",
+      "target": "feature:cantilever"
+    },
+    {
+      "source": "topic:light",
+      "target": "feature:courtyard"
+    },
+    {
+      "source": "topic:rear",
+      "target": "feature:courtyard"
+    },
+    {
+      "source": "topic:works",
+      "target": "feature:window"
+    },
+    {
+      "source": "topic:works",
+      "target": "feature:metal"
+    },
+    {
+      "source": "topic:projection",
+      "target": "feature:open"
+    },
+    {
+      "source": "topic:landUse",
+      "target": "feature:commercial"
+    },
+    {
+      "source": "topic:commercialFire",
+      "target": "feature:commercial"
+    },
+    {
+      "source": "topic:landUse",
+      "target": "feature:residential"
+    },
+    {
+      "source": "topic:tenure",
+      "target": "feature:residential"
+    },
+    {
+      "source": "topic:buildingFire",
+      "target": "feature:residential"
+    },
+    {
+      "source": "topic:guesthouse",
+      "target": "feature:guesthouse"
+    },
+    {
+      "source": "topic:bedspace",
+      "target": "feature:bedspace"
+    },
+    {
+      "source": "topic:conservation",
+      "target": "feature:reuse"
+    },
+    {
+      "source": "topic:renewal",
+      "target": "feature:reuse"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:01",
+      "text": "3層；書中照片近乎顯示整幢",
+      "pages": "9–13",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:02",
+      "text": "4層；照片顯示主要正立面",
+      "pages": "20–23",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:03",
+      "text": "3層；照片未完整展示屋頂",
+      "pages": "32–37",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:04",
+      "text": "約3層；照片未完整展示整排屋頂",
+      "pages": "46–51",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:05",
+      "text": "約3層；照片顯示正立面大部",
+      "pages": "54–59",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:06",
+      "text": "4層；照片顯示主要立面",
+      "pages": "62–70",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:07",
+      "text": "約4層可見；照片未完全顯示屋頂",
+      "pages": "74–83",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:08",
+      "text": "藍屋4層／黃屋3層／橙屋4層；須分棟看照片",
+      "pages": "86–97",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:09",
+      "text": "117號約5層／119–121號約3層／123–125號約4層；照片分棟呈現",
+      "pages": "100–109",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:10",
+      "text": "約4層；照片顯示主要正立面",
+      "pages": "112–123",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:11",
+      "text": "3層；照片顯示主要立面",
+      "pages": "130–135",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:12",
+      "text": "4層；照片未完整顯示屋頂",
+      "pages": "140–147",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:13",
+      "text": "4層；照片顯示主要立面",
+      "pages": "154–163",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:14",
+      "text": "多為4層；照片展示部分樓宇全貌",
+      "pages": "164–174",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:15",
+      "text": "4層；照片顯示主要立面",
+      "pages": "176–185",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:16",
+      "text": "約5–7層；群樓照片不能代表每棟全貌",
+      "pages": "188–198",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:17",
+      "text": "華賢坊西6–10號約2–3層／士丹頓街88–90號約6層；照片分棟",
+      "pages": "200–210",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:18",
+      "text": "約2–5層，依地勢及門牌而異；照片分棟",
+      "pages": "212–220",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:storeys",
+      "target": "case:19",
+      "text": "6層；照片顯示主要立面",
+      "pages": "222–231",
+      "basis": "比較指標"
+    },
+    {
+      "source": "feature:brick",
+      "target": "case:01",
+      "text": "青磚牆、木樓板及木構件",
+      "pages": "9–13",
+      "basis": "材料線索"
+    },
+    {
+      "source": "feature:brick",
+      "target": "case:02",
+      "text": "磚牆、木料構件；地面層外牆另用花崗石",
+      "pages": "20–23",
+      "basis": "材料線索"
+    },
+    {
+      "source": "feature:brick",
+      "target": "case:03",
+      "text": "青磚、木梁",
+      "pages": "32–37",
+      "basis": "材料線索"
+    },
+    {
+      "source": "feature:brick",
+      "target": "case:04",
+      "text": "青磚牆、木樓板及木材屋頂構件",
+      "pages": "46–51",
+      "basis": "材料線索"
+    },
+    {
+      "source": "feature:concrete",
+      "target": "case:12",
+      "text": "鋼筋混凝土",
+      "pages": "140–147",
+      "basis": "材料線索"
+    },
+    {
+      "source": "feature:concrete",
+      "target": "case:13",
+      "text": "鋼筋混凝土主體；花崗石柱及水磨石是另須分記的構件、飾面",
+      "pages": "154–163",
+      "basis": "材料線索"
+    },
+    {
+      "source": "feature:concrete",
+      "target": "case:16",
+      "text": "鋼筋混凝土結構",
+      "pages": "188–198",
+      "basis": "材料線索"
+    },
+    {
+      "source": "feature:concrete",
+      "target": "case:18",
+      "text": "鋼筋混凝土",
+      "pages": "212–220",
+      "basis": "材料線索"
+    },
+    {
+      "source": "feature:columns",
+      "target": "case:02",
+      "text": "柱支撐",
+      "pages": "20–23",
+      "basis": "形式線索"
+    },
+    {
+      "source": "feature:columns",
+      "target": "case:07",
+      "text": "花崗石柱支撐",
+      "pages": "74–83",
+      "basis": "形式線索"
+    },
+    {
+      "source": "feature:columns",
+      "target": "case:10",
+      "text": "柱支撐",
+      "pages": "112–123",
+      "basis": "形式線索"
+    },
+    {
+      "source": "feature:columns",
+      "target": "case:13",
+      "text": "柱支撐",
+      "pages": "154–163",
+      "basis": "形式線索"
+    },
+    {
+      "source": "feature:columns",
+      "target": "case:15",
+      "text": "騎樓柱支撐",
+      "pages": "176–185",
+      "basis": "形式線索"
+    },
+    {
+      "source": "feature:cantilever",
+      "target": "case:12",
+      "text": "懸臂式",
+      "pages": "140–147",
+      "basis": "形式線索"
+    },
+    {
+      "source": "feature:cantilever",
+      "target": "case:19",
+      "text": "懸臂式；以書中立面及設計描述判讀",
+      "pages": "222–231",
+      "basis": "形式線索"
+    },
+    {
+      "source": "feature:courtyard",
+      "target": "case:03",
+      "text": "早期唐樓與「甘和茶」老店；保留前後座及天井布局",
+      "pages": "32–37",
+      "basis": "空間線索"
+    },
+    {
+      "source": "feature:window",
+      "target": "case:11",
+      "text": "書中指出遊廊已圍封並加設窗戶",
+      "pages": "130–135",
+      "basis": "改動日期待查"
+    },
+    {
+      "source": "feature:window",
+      "target": "case:12",
+      "text": "原露台開放，部分後來以窗及欄杆改動",
+      "pages": "140–147",
+      "basis": "改動日期待查"
+    },
+    {
+      "source": "feature:metal",
+      "target": "case:19",
+      "text": "原為開放式，後多處加設金屬圍封",
+      "pages": "222–231",
+      "basis": "改動日期待查"
+    },
+    {
+      "source": "feature:open",
+      "target": "case:07",
+      "text": "原有開放遊廊，局部現況經改動",
+      "pages": "74–83",
+      "basis": "原有形式"
+    },
+    {
+      "source": "feature:open",
+      "target": "case:12",
+      "text": "原露台開放，部分後來以窗及欄杆改動",
+      "pages": "140–147",
+      "basis": "原有形式"
+    },
+    {
+      "source": "feature:open",
+      "target": "case:13",
+      "text": "原為開放式；局部經活化修復",
+      "pages": "154–163",
+      "basis": "原有形式"
+    },
+    {
+      "source": "feature:open",
+      "target": "case:19",
+      "text": "原為開放式，後多處加設金屬圍封",
+      "pages": "222–231",
+      "basis": "原有形式"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:01",
+      "text": "歷史上為雜貨店",
+      "pages": "9–13",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:02",
+      "text": "歷史上有押店及其他店舖",
+      "pages": "20–23",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:03",
+      "text": "甘和茶店舖",
+      "pages": "32–37",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:04",
+      "text": "歷史上為百貨公司；書中照片為商舖",
+      "pages": "46–51",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:05",
+      "text": "竹蔗水店舖",
+      "pages": "54–59",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:06",
+      "text": "店舖",
+      "pages": "62–70",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:07",
+      "text": "店舖",
+      "pages": "74–83",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:09",
+      "text": "押店、賓館、茶樓及其他店舖，按門牌而異",
+      "pages": "100–109",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:10",
+      "text": "曾有麵包店；地面層後作商業用途",
+      "pages": "112–123",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:11",
+      "text": "書中照片為商業店面",
+      "pages": "130–135",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:12",
+      "text": "茶葉店舖",
+      "pages": "140–147",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:13",
+      "text": "歷史上為雷生春藥店；後活化作中醫藥用途",
+      "pages": "154–163",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:14",
+      "text": "200號活化後地舖售賣花卉及園藝用品；其他門牌各異",
+      "pages": "164–174",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:15",
+      "text": "歷史上為餐室；其後為商舖",
+      "pages": "176–185",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:16",
+      "text": "多為店舖、工場或相關用途",
+      "pages": "188–198",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:commercial",
+      "target": "case:18",
+      "text": "住宅入口及昔日小型印刷相關用途",
+      "pages": "212–220",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:residential",
+      "target": "case:08",
+      "text": "商舖、診所、住宅等，隨樓宇及時期而異",
+      "pages": "86–97",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:residential",
+      "target": "case:17",
+      "text": "住宅及街坊用途，分棟而異",
+      "pages": "200–210",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:residential",
+      "target": "case:18",
+      "text": "住宅入口及昔日小型印刷相關用途",
+      "pages": "212–220",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:residential",
+      "target": "case:19",
+      "text": "住宅出入口及相鄰商舖",
+      "pages": "222–231",
+      "basis": "用途及年代待查"
+    },
+    {
+      "source": "feature:guesthouse",
+      "target": "case:09",
+      "text": "押店、賓館、茶樓及其他店舖，按門牌而異",
+      "pages": "100–109",
+      "basis": "牌照與營運日期待查"
+    },
+    {
+      "source": "feature:bedspace",
+      "target": "case:19",
+      "text": "戰後「散仔館」式住宅；六層弧形轉角樓",
+      "pages": "222–231",
+      "basis": "床位數、出租方式及日期待查"
+    },
+    {
+      "source": "feature:reuse",
+      "target": "case:13",
+      "text": "歷史上為雷生春藥店；後活化作中醫藥用途",
+      "pages": "154–163",
+      "basis": "項目範圍與日期待查"
+    },
+    {
+      "source": "feature:reuse",
+      "target": "case:14",
+      "text": "200號活化後地舖售賣花卉及園藝用品；其他門牌各異",
+      "pages": "164–174",
+      "basis": "項目範圍與日期待查"
+    },
+    {
+      "source": "feature:reuse",
+      "target": "case:18",
+      "text": "戰後第四代唐樓；曾聚集印刷業，部分樓宇獲保留活化",
+      "pages": "212–220",
+      "basis": "項目範圍與日期待查"
+    }
+  ],
+  "comparisons": [
+    {
+      "law": "law-04",
+      "name": "1903 · Column-supported verandahs",
+      "question": "Did column-supported verandahs disappear after 1903?",
+      "finding": "Three cases have column support and construction dates after 1903. Building plans would help establish whether each verandah projected over public land and what approvals it received.",
+      "records": [
+        {
+          "case": "case:02",
+          "period": "Unclear",
+          "evidence": "柱支撐",
+          "pages": "書第20–23頁"
+        },
+        {
+          "case": "case:07",
+          "period": "After",
+          "evidence": "花崗石柱支撐",
+          "pages": "書第74–83頁"
+        },
+        {
+          "case": "case:13",
+          "period": "After",
+          "evidence": "柱支撐",
+          "pages": "書第154–163頁"
+        },
+        {
+          "case": "case:15",
+          "period": "After",
+          "evidence": "騎樓柱支撐",
+          "pages": "書第176–185頁"
+        },
+        {
+          "case": "case:10",
+          "period": "Unclear",
+          "evidence": "柱支撐",
+          "pages": "書第112–123頁"
+        }
+      ]
+    },
+    {
+      "law": "law-06",
+      "name": "1935 · Materials and balcony design",
+      "question": "Were reinforced-concrete shophouses already built before 1935?",
+      "finding": "Both four-storey cases predate 1935. Their shared reinforced-concrete structure supported different designs, a cantilevered balcony and a column-supported verandah.",
+      "records": [
+        {
+          "case": "case:12",
+          "period": "Before",
+          "evidence": "4 storeys · Reinforced concrete · 懸臂式露台",
+          "pages": "書第140–147頁"
+        },
+        {
+          "case": "case:13",
+          "period": "Before",
+          "evidence": "4 storeys · Reinforced concrete · 柱支撐",
+          "pages": "書第154–163頁"
+        }
+      ]
+    },
+    {
+      "law": "law-12",
+      "name": "1956 · Storey counts",
+      "question": "How do recorded storey counts compare across 1956?",
+      "finding": "A six-storey case is documented after 1956. The dates of the taller buildings in the two uncertain records could change the comparison. The Wing Lee Street range describes a group of buildings.",
+      "records": [
+        {
+          "case": "case:18",
+          "period": "Before",
+          "evidence": "約2–5層，依地勢及門牌而異；照片分棟",
+          "pages": "書第212–220頁"
+        },
+        {
+          "case": "case:19",
+          "period": "After",
+          "evidence": "6層；照片顯示主要立面",
+          "pages": "書第222–231頁"
+        },
+        {
+          "case": "case:16",
+          "period": "Unclear",
+          "evidence": "約5–7層；群樓照片不能代表每棟全貌",
+          "pages": "書第188–198頁"
+        },
+        {
+          "case": "case:17A",
+          "period": "Unclear",
+          "evidence": "約6層",
+          "pages": "書第200–210頁"
+        }
+      ]
+    }
+  ]
+}

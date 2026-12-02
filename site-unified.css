@@ -1,0 +1,20 @@
+body,button,input,select,textarea,svg text{font-family:'Libre Caslon Display','Noto Serif TC',Georgia,serif!important}h1,h2,h3,h4,.page-title,.brand-wordmark b{font-family:'Libre Caslon Display','Noto Serif TC',Georgia,serif!important}body{font-size:17px}button,select,input{font-size:16px}.combined-opening,.author-page{padding:60px 5% 30px}.combined-opening h1,.author-page h1{font-size:clamp(38px,5vw,64px);font-weight:400;margin:10px 0 25px}.combined-opening nav{display:flex;gap:25px}.combined-opening a{border-bottom:1px solid;padding-bottom:8px}.author-page{min-height:60vh;max-width:1000px}.author-page p{font-size:21px;line-height:1.8}.language-toggle{border:1px solid #acb99b;background:transparent;color:inherit;padding:10px 13px;font-size:16px;cursor:pointer;margin-left:14px}.translation-note{font-size:15px;padding:12px 5%;background:#e8e8d9;color:#38513d}html[lang=zh-Hant] body{font-family:'Noto Serif TC','Songti TC','PMingLiU',serif!important}html[lang=zh-Hant] h1,html[lang=zh-Hant] h2,html[lang=zh-Hant] h3{font-family:'Noto Serif TC','Songti TC',serif!important}@media(max-width:700px){.combined-opening,.author-page{padding-top:30px}.language-toggle{margin-left:5px}}
+.online-resources{padding:30px 5% 70px;background:#e8e8dc;color:#253b31}.online-resources h2{font-size:42px;font-weight:400}.online-resources h3{font-size:26px;font-weight:400;margin:0 0 8px}.online-resources p{font-size:19px;line-height:1.7}.author-page{color:var(--ink);background:var(--paper)}
+
+.language-switcher{display:flex;gap:0;margin-left:12px;border:1px solid #acb99b;border-radius:3px;flex-shrink:0}.language-switcher button{background:transparent;color:inherit;border:0;padding:10px 12px;cursor:pointer;font-size:16px;white-space:nowrap}.language-switcher button[aria-pressed=true]{background:#e3d3a6;color:#253b31}.language-switcher button:focus-visible{outline:2px solid #e3d3a6;outline-offset:3px}@media(max-width:620px){.language-switcher{margin-left:5px}.language-switcher button{padding:9px 8px;font-size:14px}}
+/* Keep long grouping labels clear of the native select arrow. */
+.archive-basis{display:flex;align-items:center;flex-wrap:wrap;gap:14px 18px}
+.archive-basis label{margin:0;flex:0 0 auto}
+.archive-basis #basis{width:340px;min-width:0;max-width:100%;height:auto;min-height:48px;line-height:1.5;padding:12px 42px 12px 16px;box-sizing:border-box;text-overflow:clip}
+.archive-basis p{flex:1 0 100%;margin:0}
+@media(max-width:850px){.archive-basis label{flex-basis:100%}.archive-basis #basis{width:100%}}
+
+html[lang=zh-Hant] .page-title .chinese{display:none}html[lang=zh-Hant] .law-content p,html[lang=zh-Hant] .modal-copy{line-height:1.9}html[lang=zh-Hant] .page-opening h1{letter-spacing:.02em}
+
+.citation-zh{display:none}html[lang=zh-Hant] .citation-zh{display:block;font-weight:600}
+
+html[lang=en] .page-title .chinese,html[lang=en] .history-opening .chinese,html[lang=en] .online-resources p[lang=zh-Hant]{display:none}
+
+html[lang=en] #references-title span[lang=zh-Hant]{display:none}
+
+.translation-note{position:relative;display:flex;align-items:center;gap:20px;justify-content:space-between}.translation-note-close{flex:none;border:0;background:transparent;color:inherit;font-size:26px;line-height:1;min-width:40px;min-height:40px;cursor:pointer}.translation-note-close:hover{background:#38513d14}.translation-note-close:focus-visible{outline:2px solid currentColor;outline-offset:2px}

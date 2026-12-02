@@ -1,0 +1,171 @@
+/* Paper covers and photographic leaves share the existing booklet controls. */
+.decade-booklet {
+  position: relative;
+  border-radius: 3px 7px 7px 3px;
+  background: #e6e5d3;
+  box-shadow: 2px 2px 0 #f4f1e4, 4px 4px 0 #a5ae92,
+    6px 6px 0 #eeeada, 8px 8px 0 #acb99b55;
+}
+.decade-booklet > summary {
+  border-radius: inherit;
+  isolation: isolate;
+}
+.decade-booklet > summary::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 12px;
+  z-index: 5;
+  pointer-events: none;
+  border-right: 1px solid #8c96744d;
+  background: linear-gradient(90deg, #52634722, #fcf7e82b 38%, #6c775e1c);
+}
+.decade-booklet .booklet-cover {
+  overflow: visible;
+  background: linear-gradient(140deg, #f1eddf, #dcdcc6);
+  perspective: 850px;
+}
+.booklet-sheet {
+  position: absolute;
+  inset: 7% 6% 8% 7%;
+  display: block;
+  padding: 6px 6px 13px;
+  border: 1px solid #c9c6b5;
+  background: #faf7ed;
+  box-shadow: 0 3px 7px #283d292b;
+  transform-origin: 50% 88%;
+  backface-visibility: hidden;
+  transition: transform .5s cubic-bezier(.22,.72,.2,1),
+    box-shadow .5s ease;
+}
+.booklet-sheet:nth-child(1) {
+  z-index: 3;
+  transform: rotate(-1deg);
+}
+.booklet-sheet:nth-child(2) {
+  z-index: 2;
+  transform: translate(3px, -3px) rotate(1deg);
+}
+.booklet-sheet:nth-child(3) {
+  z-index: 1;
+  transform: translate(6px, -6px) rotate(2deg);
+}
+.booklet-sheet img {
+  display: block;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  filter: grayscale(.65);
+}
+.decade-booklet .booklet-spine {
+  z-index: 4;
+  left: 7px;
+  background: #83916b55;
+}
+.decade-booklet .booklet-cover-copy {
+  padding-left: 24px;
+}
+.decade-booklet > summary:focus-visible {
+  outline: 2px solid #526a42;
+  outline-offset: 12px;
+}
+.decade-booklet:not([open]) > summary:focus-visible .booklet-sheet:nth-child(1) {
+  transform: translate(-18%, 4%) rotate(-13deg) scale(.70);
+}
+.decade-booklet:not([open]) > summary:focus-visible .booklet-sheet:nth-child(2) {
+  transform: translate(18%, 4%) rotate(13deg) scale(.70);
+}
+.decade-booklet:not([open]) > summary:focus-visible .booklet-sheet:nth-child(3) {
+  transform: translate(0, -43%) rotate(0deg) scale(.70);
+}
+@media (hover: hover) and (pointer: fine) {
+  .decade-booklet:not([open]) > summary:hover {
+    background: #e6e5d3;
+  }
+  .decade-booklet:not([open]) > summary:hover .booklet-sheet {
+    box-shadow: 0 10px 16px #283d2938;
+  }
+  .decade-booklet:not([open]) > summary:hover .booklet-sheet:nth-child(1) {
+    transform: translate(-18%, 4%) rotate(-13deg) scale(.70);
+  }
+  .decade-booklet:not([open]) > summary:hover .booklet-sheet:nth-child(2) {
+    transform: translate(18%, 4%) rotate(13deg) scale(.70);
+  }
+  .decade-booklet:not([open]) > summary:hover .booklet-sheet:nth-child(3) {
+    transform: translate(0, -43%) rotate(0deg) scale(.70);
+  }
+  .decade-booklet:not([open]) > summary:hover .booklet-cover[data-preview-count="1"] .booklet-sheet {
+    transform: translateY(-5%) rotate(-3deg) scale(.96);
+  }
+}
+/* Expanded books retain a compact cover and the existing paginated spread. */
+.decade-booklet[open] > summary::before {
+  display: none;
+}
+.decade-booklet[open] .booklet-sheet {
+  inset: 6px;
+  padding: 3px;
+  transform: none;
+  box-shadow: none;
+}
+.decade-booklet[open] .booklet-sheet:nth-child(n+2) {
+  display: none;
+}
+.decade-booklet[open] .booklet-inside {
+  animation: booklet-spread-in .25s ease-out;
+}
+@keyframes booklet-spread-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 620px) {
+  .booklet-sheet { padding: 4px 4px 9px; }
+  .decade-booklet .booklet-cover-copy { padding-left: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .booklet-sheet { transition: none; }
+  .decade-booklet[open] .booklet-inside { animation: none; }
+}
+
+.archive-basis{margin:24px 0;padding:24px;border:1px solid #a9b79b}.archive-basis label{font-weight:600;margin-right:12px}.archive-basis select{font:inherit;padding:12px;background:#e5e7d7;color:#284534;border:1px solid #9cab8d;max-width:100%}.archive-basis p{line-height:1.7;margin:14px 0 0;max-width:76ch}.construction-caption{font-size:15px;line-height:1.6;color:#486143;margin:12px 0}.archive-basis a{text-decoration:underline}
+/* Archival folders with photographs rising from the pocket. */
+.decade-booklet{margin-top:26px;border-radius:4px 12px 12px 12px;box-shadow:0 5px 0 #bdc5aa,0 10px 20px #263d2414}
+.decade-booklet>summary::before{display:none}
+.decade-booklet .booklet-cover{margin:30px 18px 0;overflow:visible;background:#aebb98;border-radius:5px 12px 0 0}
+.decade-booklet .booklet-cover::before{content:"";position:absolute;left:0;top:-22px;width:43%;height:30px;background:#aebb98;border:1px solid #8e9e79;border-bottom:0;border-radius:9px 14px 0 0;z-index:0}
+.decade-booklet .booklet-cover::after{content:"";position:absolute;inset:48% -1px -1px;background:linear-gradient(115deg,#d1d6ba,#b8c49e);border:1px solid #94a27d;border-radius:4px 16px 0 0;box-shadow:0 -3px 7px #233d2414;z-index:4;pointer-events:none}
+.decade-booklet .booklet-spine{display:none}
+.decade-booklet .booklet-cover-copy{background:#e6e5d3}
+.decade-booklet[open] .booklet-cover{margin:12px;background:transparent}
+.decade-booklet[open] .booklet-cover::before,.decade-booklet[open] .booklet-cover::after{display:none}
+/* Place the label on the pocket, with unobstructed previews above it. */
+.decade-booklet:not([open]){border:0;background:transparent;box-shadow:none;border-radius:0}
+.decade-booklet:not([open])>summary,.decade-booklet:not([open])>summary:hover{background:transparent}
+.decade-booklet:not([open]) .booklet-cover{margin:26px 0 0;aspect-ratio:.9}
+.decade-booklet:not([open]) .booklet-cover::after{inset:49% 0 0;box-shadow:0 8px 12px #263d2414}
+.decade-booklet:not([open]) .booklet-cover-copy{position:absolute;left:0;right:0;top:54%;padding:18px 22px;background:transparent;z-index:7;pointer-events:none;gap:10px}
+.decade-booklet:not([open]) .booklet-cover-copy strong{font-size:clamp(25px,2.5vw,38px)}
+.decade-booklet:not([open]) .booklet-open-hint{position:absolute;bottom:12px;left:22px;right:22px;margin:0;padding:10px 0 0;z-index:7;border-top:1px solid #8f9e79}
+.decade-booklet:not([open]) .booklet-sheet{inset:10% 13% 47%;padding:5px 5px 10px;transform-origin:50% 85%}
+.decade-booklet:not([open])>summary:is(:hover,:focus-visible) .booklet-sheet{z-index:6;box-shadow:0 8px 12px #263d2430}
+.decade-booklet:not([open])>summary:is(:hover,:focus-visible) .booklet-sheet:nth-child(1){transform:translate(-22%,-10%) rotate(-13deg) scale(.72)}
+.decade-booklet:not([open])>summary:is(:hover,:focus-visible) .booklet-sheet:nth-child(2){transform:translate(22%,-10%) rotate(13deg) scale(.72)}
+.decade-booklet:not([open])>summary:is(:hover,:focus-visible) .booklet-sheet:nth-child(3){transform:translate(0,-38%) rotate(0deg) scale(.72)}
+.decade-booklet:not([open])>summary:is(:hover,:focus-visible) .booklet-cover[data-preview-count="1"] .booklet-sheet{transform:translateY(-12%) rotate(-3deg) scale(.9)}
+@media(max-width:620px){.decade-booklet:not([open]) .booklet-cover{aspect-ratio:.72}.decade-booklet:not([open]) .booklet-cover-copy{padding:10px 12px}.decade-booklet:not([open]) .booklet-cover-copy strong{font-size:26px}.decade-booklet:not([open]) .booklet-open-hint{left:12px;right:12px}}
+/* Compact folder covers; expanded photographs keep their existing size. */
+.decade-booklet:not([open]){width:84%;max-width:270px;justify-self:center}
+.decade-booklet:not([open]) .booklet-cover-copy{padding:10px 14px;gap:6px;top:48%}
+.decade-booklet:not([open]) .booklet-cover::after{top:44%}
+.decade-booklet:not([open]) .booklet-cover-copy strong{font-size:clamp(20px,2vw,28px)}
+.decade-booklet:not([open]) .booklet-cover-copy .eyebrow{font-size:10px}
+.decade-booklet:not([open]) .booklet-cover-copy>span:last-child{font-size:13px}
+.decade-booklet:not([open]) .booklet-open-hint{font-size:13px;left:14px;right:14px;bottom:10px;padding-top:8px}
+@media(max-width:620px){.decade-booklet:not([open]){width:90%;max-width:240px}.decade-booklet:not([open]) .booklet-cover-copy strong{font-size:22px}.decade-booklet:not([open]) .booklet-cover-copy{padding:10px}.decade-booklet:not([open]) .booklet-open-hint{left:10px;right:10px}}
+/* Anchor the label above the action instead of letting long titles collide. */
+.decade-booklet:not([open]) .booklet-cover-copy{top:auto;bottom:48px;padding:0 14px;gap:6px}
+.decade-booklet:not([open]) .booklet-cover-copy strong{font-size:clamp(18px,1.8vw,24px);line-height:1.15;overflow-wrap:anywhere}
+.decade-booklet:not([open]) .booklet-cover-copy .eyebrow{line-height:1.2}
+.decade-booklet:not([open]) .booklet-cover-copy>span:last-child{line-height:1.35}
+.decade-booklet:not([open]) .booklet-open-hint{bottom:10px;min-height:27px;line-height:1.3}
+@media(max-width:620px){.decade-booklet:not([open]) .booklet-cover-copy{top:auto;bottom:46px;padding:0 10px}.decade-booklet:not([open]) .booklet-cover-copy strong{font-size:20px}}
